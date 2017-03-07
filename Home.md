@@ -5,7 +5,7 @@ Welcome to the agile-idm-web-ui wiki!
 * Requirements:
  * add Dropbox authentication
  * update the interface to the policy decision point and split this in a separate component
- * hash users' passwords
+ 
 
 * Nice to have:
  * list entities by type in separate endpoint for the api
@@ -13,7 +13,9 @@ Welcome to the agile-idm-web-ui wiki!
 
 # Current status since last release:
 
-* change the console-based script to generate users and clients to use the API without enforcement to ensure that policies were created for every entity
+* additional features:
+ * change the console-based script to generate users and clients to use the API without enforcement to ensure that policies were created for every entity
+ * hash users' passwords
 
 * bug fixes:
 
