@@ -22,7 +22,7 @@ Current status since last release:
 
  * fix to ensure that the client id is propagated to the provider strategies. This allows strategies to create tokens for a particular oauth2 flow and for a particular client, to ensure that there are no race conditions. 
 
- * fix add expiration time, and deletion of tokens that expired (when they are queried) a general cleanup of the token db may still be required in the future... 
+ * fix add expiration time, and deletion of tokens that expired (when they are queried). Also a general cleanup of the token db happens whenever tokens are iterated, so we keep only tokens that are valid.
  
  * fix session sync issue between passport and tokens stored in the db (this was generating an error when integrated with OS.js from which the only way to recover is to delete cookies from the browser)
 
