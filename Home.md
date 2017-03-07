@@ -9,6 +9,7 @@ Welcome to the agile-idm-web-ui wiki!
 
 * Nice to have:
  * list entities by type in separate endpoint for the api
+ * improve errror handling when the redirect to is lost in the login page (url must be a string error)
 
 # Current status since last release:
 
