@@ -1,6 +1,6 @@
 Welcome to the agile-idm-web-ui wiki!
 
-Roadmap:
+# Roadmap:
 
 * Requirements:
  * add Dropbox authentication
@@ -10,7 +10,7 @@ Roadmap:
 * Nice to have:
  * list entities by type in separate endpoint for the api
 
-Current status since last release:
+# Current status since last release:
 
 * change the console-based script to generate users and clients to use the API without enforcement to ensure that policies were created for every entity
 
@@ -26,7 +26,7 @@ Current status since last release:
  
  * fix session sync issue between passport and tokens stored in the db (this was generating an error when integrated with OS.js from which the only way to recover is to delete cookies from the browser)
 
-Functionality for v1.0.1 (Passport and LevelDB pre-release)
+# Functionality for v1.0.1 (Passport and LevelDB pre-release)
 
 
 * Oauth Server functionality:
