@@ -8,6 +8,7 @@ Welcome to the agile-idm-web-ui wiki!
  
 
 * Nice to have:
+ * test the enforcement of strict json schema https://github.com/tdegrunt/jsonschema/issues/173
  * list entities by type in separate endpoint for the api
  * improve errror handling when the redirect to is lost in the login page (url must be a string error)
 
