@@ -4,7 +4,8 @@ Welcome to the agile-idm-web-ui wiki!
 
 ## Requirements:
  * update the interface to the policy decision point and split this in a separate component
- 
+ * add endpoint to delete an attribute
+ * add endpoint to list all users, and groups
 
 ## Nice to have:
  * test the enforcement of strict json schema https://github.com/tdegrunt/jsonschema/issues/173
