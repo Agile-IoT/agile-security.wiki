@@ -2,23 +2,23 @@ Welcome to the agile-idm-web-ui wiki!
 
 # Roadmap:
 
-* Requirements:
- * add Dropbox authentication
+## Requirements:
  * update the interface to the policy decision point and split this in a separate component
  
 
-* Nice to have:
+## Nice to have:
  * test the enforcement of strict json schema https://github.com/tdegrunt/jsonschema/issues/173
  * list entities by type in separate endpoint for the api
- * improve errror handling when the redirect to is lost in the login page (url must be a string error)
+ * improve error handling when the redirect to is lost in the login page (url must be a string error)
 
 # Current status since last release:
 
-* additional features:
+## Additional features:
+ * Dropbox authentication
  * change the console-based script to generate users and clients to use the API without enforcement to ensure that policies were created for every entity
  * hash users' passwords
 
-* bug fixes:
+## bug fixes:
 
  * fix group issue reported in agile-idm-entity-storage: groups now can be deleted without removing entities first. Before there was an inconsistency when this was the case.
 
