@@ -8,13 +8,14 @@ Welcome to the agile-idm-web-ui wiki!
  * add endpoint to list all users, and groups
 
 ## Nice to have:
- * test the enforcement of strict json schema https://github.com/tdegrunt/jsonschema/issues/173
- * list entities by type in separate endpoint for the api
  * improve error handling when the redirect to is lost in the login page (url must be a string error)
 
 # Current status since last release:
 
 ## Additional features:
+ 
+ * policy enforcement over nested attributes, i.e. credentials.dropbox
+ * support for the  enforcement of strict json schema https://github.com/tdegrunt/jsonschema/issues/173
  * Dropbox authentication
  * change the console-based script to generate users and clients to use the API without enforcement to ensure that policies were created for every entity
  * hash users' passwords
