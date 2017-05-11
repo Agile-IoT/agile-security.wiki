@@ -13,16 +13,16 @@ Welcome to the agile-idm-web-ui wiki!
 # Current status since last release:
 
 ## Additional features:
- 
  * policy enforcement over nested attributes, i.e. credentials.dropbox
  * support for the  enforcement of strict json schema https://github.com/tdegrunt/jsonschema/issues/173
  * Dropbox authentication
  * change the console-based script to generate users and clients to use the API without enforcement to ensure that policies were created for every entity
  * hash users' passwords
-
+ 
 ## bug fixes:
+ * fix non-deterministic behaviour during login (sometimes another user was chosen).
 
- * fix group issue reported in agile-idm-entity-storage: groups now can be deleted without removing entities first. Before there was an inconsistency when this was the case.
+  * fix group issue reported in agile-idm-entity-storage: groups now can be deleted without removing entities first. Before there was an inconsistency when this was the case.
 
  * fix issue when the same user logs is with different clients: when the same user used different clients simultaneously, there was only one session valid.
 
