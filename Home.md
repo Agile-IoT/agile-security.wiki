@@ -1,5 +1,11 @@
 Welcome to the agile-idm-web-ui wiki!
 
+# Troubleshooting
+
+If you get something like this:
+```wrong schema error when validating entity {"name":"my sensor","credentials":{"xively":"123"}} error: SchemaError: no such schema```
+It means you are trying to create an entity type that is not there (referenced by the $DATA/idm/conf/agile-idm-core-conf.js file in your gateway). To change this add this to the configuration file the entity type and the default policies.
+
 # Roadmap:
 
 ## Requirements:
