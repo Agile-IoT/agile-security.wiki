@@ -1,6 +1,6 @@
-# Troubleshooting
 
-## URI Client Doesn't match during log in
+
+# URI Client Doesn't match during log in
 
 For security reasons, AGILE-IDM must check the locations (URI) of clients relying on IDM for authentication of users. For example, the AGILE OSJS interface. So, to make this work by default, IDM and OSJS are configured during the *fist* boot. IDM creates a default client for OSJS, and also agile-OSJS is permanently configured  with a redirect URI pointing to the OSJS web interface. For this, the host and port used are taken from:
 * AGILE_HOST env variable: this variable is used by the docker compose file. If this variable is present, it is for the configuration.
@@ -14,7 +14,7 @@ To solve this, if your gateway's name or IP has changed you would need to set it
 
 
 
-## Wrong entity type
+# Wrong entity type
 
 If you get something like this:
 ```wrong schema error when validating entity {"name":"my sensor","credentials":{"xively":"123"}} error: SchemaError: no such schema```
