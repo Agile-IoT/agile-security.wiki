@@ -30,6 +30,9 @@ Alternatively, you can checkout the agile-ui security branch and execute it with
 
 Now, set the TOKEN as an env variables, and to test the pdp, execute the following  CURL lines.
 
+# Mappings
+
+This shows the mappings between the PDP, and the API ( API in bash comment after the PDP call )
 ## DEVICE
 
 
