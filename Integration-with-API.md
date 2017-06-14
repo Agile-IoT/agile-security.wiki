@@ -1,13 +1,36 @@
-#Sketch of API integration with PDP
 
-For reference API used was described here: 
+# Integration steps
 
-http://petstore.swagger.io/?url=http://agile-iot.github.io/agile-api-spec/docs/swagger/api.swagger.yml
+Checkout the pdp tag from docker-hub for IDM.
+
+Then execute the following code updating your token.
+
+```
+var token = "MhydyN9dEfGvLUiqXqgAkCuAQ8l8U9pukrzyDDwzj9xiPW5ZpNTFBHutQIkxdb5z";
+var api = ''
+var idmurl = 'http://agilegw.local:3000';
+
+var agile = require('agile-sdk')({
+ api: api,
+ idm: idmurl,
+ token: token
+});
 
 
+agile.idm.entity.create("dummy001122334455","device",{"name":"Dummy"})
+.then(function(entity){
+  console.log('device created !'+JSON.stringify(entity))
+}).catch(function(err) {
+  console.log(err)
+});
 
 
-DEVICE
+```
+Alternatively, you can checkout the agile-ui security branch and execute it with npm (and pass the token as query argument, i.e. /?token=blabla. When you register a device, this UI is already creating the device in IDM.
+
+Now, set the TOKEN as an env variables, and to test the pdp, execute the following  CURL lines.
+
+## DEVICE
 
 
 curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/data/device/dummy001122334455/' -d '{"action":"status", "operation":"get"}'  # GET /device/{deviceId}/status
@@ -29,7 +52,7 @@ curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPO
 
 
 
-DEVICE MANAGER
+## DEVICE MANAGER
 
 curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/data/device/dummy001122334455/' -d '{"action":"description", "operation":"get"}'  # GET/devices ........ This happens for each device description
 
@@ -47,7 +70,7 @@ curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPO
 curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/data/device/dummy001122334455/' -d '{"action":"description", "operation":"delete"}'  # DELETE /devices/{deviceId}
 
 
-PROTOCOL MANAGER
+## PROTOCOL MANAGER
 
 curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/management/' -d '{"action":"protocol", "operation":"get"}'  # GET/protocols
 
