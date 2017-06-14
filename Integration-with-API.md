@@ -38,7 +38,7 @@ curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPO
 curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/data/device/dummy001122334455/' -d '{"action":"components", "operation":"get"}'  # GET /device/{deviceId}/
 
 
-curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/data/device/dummy001122334455/' -d '{"action":"components", "operation":"post"}'  #POST /device/{deviceId}/{componentId}
+curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/data/device/dummy001122334455/componentId' -d '{"action":"components", "operation":"post"}'  #POST /device/{deviceId}/{componentId}
 
 
 
