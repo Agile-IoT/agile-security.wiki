@@ -1,7 +1,7 @@
 
 # Integration steps
 
-Checkout the pdp tag from docker-hub for IDM.
+Checkout the pdp tag from docker-hub for IDM (https://hub.docker.com/r/agileiot/agile-idm-armv7l/tags/)
 
 Then execute the following code updating your token.
 
