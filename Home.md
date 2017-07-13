@@ -22,6 +22,9 @@ Welcome to the agile-idm-web-ui wiki!
  * Dropbox authentication
  * change the console-based script to generate users and clients to use the API without enforcement to ensure that policies were created for every entity
  * hash users' passwords
+ * endpoints to reset passwords for own and other users if admin
+ * endpoints to fetch and write attribute's policies
+ * initial mockup of pdp for actions in the AGILE API (for initial integration)
  
 ## bug fixes:
  * fix non-deterministic behaviour during login (sometimes another user was chosen).
