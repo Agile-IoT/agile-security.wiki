@@ -4,8 +4,6 @@ Welcome to the agile-idm-web-ui wiki!
 
 ## Requirements:
  * update the interface to the policy decision point and split this in a separate component
- * add endpoint to delete an attribute
- * add endpoint to list all users, and groups
 
 ## Nice to have:
  * improve error handling when the redirect to is lost in the login page (url must be a string error)
@@ -25,6 +23,9 @@ Welcome to the agile-idm-web-ui wiki!
  * endpoints to reset passwords for own and other users if admin
  * endpoints to fetch and write attribute's policies
  * initial mockup of pdp for actions in the AGILE API (for initial integration)
+ * add endpoint to delete an attribute
+ * add endpoint to list all users, and groups
+
  
 ## bug fixes:
  * fix non-deterministic behaviour during login (sometimes another user was chosen).
