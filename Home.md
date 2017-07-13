@@ -12,6 +12,10 @@ Welcome to the agile-idm-web-ui wiki!
 
 # Current status since last release:
 
+
+# Functionality for v1.0.2 
+
+
 ## Additional features:
  * policy enforcement over nested attributes, i.e. credentials.dropbox
  * support for the  enforcement of strict json schema https://github.com/tdegrunt/jsonschema/issues/173
