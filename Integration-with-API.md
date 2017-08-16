@@ -63,7 +63,7 @@ curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XDE
 
 curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XGET 'http://agilegw.local:3000/api/v1/pdp/device/dummy001122334455/description' # GET/devices ........ This happens for each device description
 
-curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/gateway/device' # POST /devices/
+curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/gateway/self/device' # POST /devices/
 
 curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XGET 'http://agilegw.local:3000/api/v1/pdp/device/dummy001122334455/description' # POST/devices/typeof ...maybe this is equivalent to finding out the information of a device?? talk to Csaba
 
@@ -79,26 +79,26 @@ curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPO
 
 ## PROTOCOL MANAGER
 
-curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XGET 'http://agilegw.local:3000/api/v1/pdp/gateway/protocols/{protocolId}'
+curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XGET 'http://agilegw.local:3000/api/v1/pdp/gateway/self/protocols/{protocolId}'
 .. this happens for each protocol  # GET/protocols
 
 
-curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XGET 'http://agilegw.local:3000/api/v1/pdp/gateway/protocols/{protocolId}'  # GET /protocols/{protocolId}
+curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XGET 'http://agilegw.local:3000/api/v1/pdp/gateway/self/protocols/{protocolId}'  # GET /protocols/{protocolId}
 
 
 
-curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/gateway/protocols/{protocolId}'  # POST /protocols/{protocolId}
+curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/gateway/self/protocols/{protocolId}'  # POST /protocols/{protocolId}
 
 
-curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XDELETE 'http://agilegw.local:3000/api/v1/pdp/gateway/protocols/{protocolId}'  # DELETE /protocols/{protocolId}
+curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XDELETE 'http://agilegw.local:3000/api/v1/pdp/gateway/self/protocols/{protocolId}'  # DELETE /protocols/{protocolId}
 
 
 curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XGET 'http://agilegw.local:3000/api/v1/pdp/device/123/description'   # GET/protocols/devices ........ This happens for each device description
 
 
-curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XGET 'http://agilegw.local:3000/api/v1/pdp/gateway/discovery'  # GET/protocols/discovery
+curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XGET 'http://agilegw.local:3000/api/v1/pdp/gateway/self/discovery'  # GET/protocols/discovery
 
 
-curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/gateway/discovery   # POST /protocols/discovery
+curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XPOST 'http://agilegw.local:3000/api/v1/pdp/gateway/self/discovery   # POST /protocols/discovery
 
-curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XDELETE 'http://agilegw.local:3000/api/v1/pdp/gateway/discovery'   # DELETE /protocols/discovery
+curl -H "Authorization: bearer $TOKEN" -H "Content-Type: application/json"  -XDELETE 'http://agilegw.local:3000/api/v1/pdp/gateway/self/discovery'   # DELETE /protocols/discovery
