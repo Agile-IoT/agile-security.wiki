@@ -1,6 +1,8 @@
 
 # Integration steps
 
+Get the image tagged as pdp-refactor from agile-security in your docker-compose configuration from agile-stack
+
 Execute the following code updating your token.
 
 ```
