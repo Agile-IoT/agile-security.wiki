@@ -3,7 +3,12 @@ Welcome to the agile-idm-web-ui wiki!
 # Roadmap:
 
 ## Requirements:
- * update the interface to the policy decision point and split this in a separate component
+
+## Add tests for meta policy settings (limit, and intermediate values)
+## Add tests for audit (check that all writes to attributes or calls to the pdp work)
+## Finish lock test
+## Add meta policy to some conf file in idm-core and check that they are enforced always.
+
 
 ## Nice to have:
  * improve error handling when the redirect to is lost in the login page (url must be a string error)
