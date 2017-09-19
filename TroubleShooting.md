@@ -8,7 +8,7 @@ For security reasons, AGILE-IDM must check the locations (URI) of clients relyin
 
 To solve this, if your gateway's name or IP has changed you would need to set it on the AGILE_HOST and then trigger that IDM and OS.js get configured again: 
 * remove the the folder in  $DATA/idm/db (by default /mnt/data/.agile/idm/db/)
-* execute a shell on OS.js container: For this go to the location of the docker-compose file and do docker-compose exec agile-osjs /bin/bash
+* execute a shell on OS.js container: For this go to the location of the docker-compose file and do docker-compose exec agile-osjs rm /etc/configured
 ** Once you are in remove /etc/configured (this is an empty file used by AGILE-OSJS to detect whether it has been configured or not).
 * Then, restart the containers and you should have a new configuration of client and redirection of URIs used for the OSJS login
 
